@@ -1,5 +1,7 @@
 <h1>Tip Calculator</h1>
 
+<h2>Live Demo:https://arzoomansuri18.github.io/Tip-Calculator/</h2>
+
 <p>This project is a lightweight and interactive <b>Tip Calculator</b> built using <b>HTML, CSS and JavaScript.</b> It helps users calculate the tip amount and total bill per person - useful for restaurants, cafes, and group outings.</p>
 
 <h2>Features</h2>
